@@ -1,0 +1,19 @@
+# Secrets
+.env
+
+# Logs
+logs/
+*.log
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# VS Code
+.vscode/
+
+# PyInstaller output
+dist/
+build/
+*.spec
